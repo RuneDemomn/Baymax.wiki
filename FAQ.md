@@ -41,4 +41,4 @@ YES!!!
 
 ### Q: My muted role isn't working!
 
-Go to [this link](http://imgur.com/a/KZNfu) and follow the guide 
+Go to [this link](http://imgur.com/a/MkYxG) and follow the guide 
