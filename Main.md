@@ -6,7 +6,6 @@ More specifically, the bot will check a user's join date and determine the type 
 
 ##What isn't this? (yet)
 
-- It is not a tool to create custom commands of a server by server basis, though that is planned and will hopefully be implemented in the coming days to weeks.
 - It will not make your bed for you.
 - It will not talk to your girlfriend for you.
 - It (unfortunately) will not make food for you.
