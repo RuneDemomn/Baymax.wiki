@@ -131,10 +131,6 @@
 
      Replies with "PONG!"; Use this to test bot's responsiveness.
 
-**`!!donate`**
-
-     Appreciate how well the bot is functioning and want to contribute to the creator? This will give you information on how to donate!
-
 **`!!ignore [ + | - | add | remove ] <channel ID> "<reason>"`**
 
      Use: `+, add` to add a channel to be ignored from the server log.
