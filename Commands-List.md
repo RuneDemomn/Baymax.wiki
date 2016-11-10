@@ -70,7 +70,7 @@
 **`!!settokens <number> "<reason>"`**
 
      Sets the number of tokens a user has to spend in a reset period
-     See: https://github.com/RuneDemomn/Discord-ModTools/wiki/FAQ#q-tokens
+     See: https://github.com/RuneDemomn/Baymax/wiki/FAQ#q-tokens
 
 **`!!settokenreset <time in seconds> "<reason>"`**
 
