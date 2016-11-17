@@ -23,7 +23,7 @@ For regular filtering, the reset time is only bumped to the max if the user exce
 >>             example input: 5  
 
 >   You:    2  
->   RH1-N0: Okay, got it. Added 2 as the number of user given tokens per reset period!
+>   Baymax: Okay, got it. Added 2 as the number of user given tokens per reset period!
 
 
 ***This means that a user is allowed to only send 2 messages every 5 seconds before they become rate limited.***
